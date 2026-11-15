@@ -4,24 +4,45 @@ const modulosGestion = [
     numero: '01',
     icono: 'fa fa-search',
     titulo: 'Identificación y evaluación',
-    descripcion: 'MIPER, inspecciones, peligros, riesgos y hallazgos por establecimiento.',
+    descripcion: 'Matrices MIPER, inspecciones, identificación de peligros, evaluación de riesgos y registro de hallazgos por establecimiento.',
   },
   {
     numero: '02',
     icono: 'fa fa-tasks',
-    titulo: 'Planificación y ejecución',
-    descripcion: 'Programas preventivos, responsables, medidas de control, acciones correctivas y plazos.',
+    titulo: 'Planificación y prevención',
+    descripcion: 'Programas preventivos, capacitaciones, EPP, acciones correctivas, responsables, plazos y medidas de control.',
   },
   {
     numero: '03',
     icono: 'fa fa-line-chart',
     titulo: 'Seguimiento y mejora continua',
-    descripcion: 'Evidencias, validación técnica, evaluación de eficacia, documentación, indicadores y auditoría.',
+    descripcion: 'Evidencias, indicadores, validación técnica, informes institucionales, auditoría y evaluación de eficacia.',
   },
 ];
 
-const capacidadesProyecto = ['Gestión preventiva', 'Control territorial', 'Auditoría', 'Trazabilidad'];
-const tecnologiasProyecto = ['NestJS', 'React', 'Prisma', 'MySQL', 'Google Drive', 'PDFKit', 'Docker', 'Nginx'];
+const gruposModulos = [
+  { titulo: 'Gestión preventiva', descripcion: 'Tablero institucional, establecimientos, inspecciones, hallazgos, acciones correctivas y MIPER.' },
+  { titulo: 'Seguridad y salud laboral', descripcion: 'Accidentes e investigaciones, salud ocupacional, vigilancia y bienestar, EPP y capacitaciones.' },
+  { titulo: 'Emergencias y operaciones', descripcion: 'PISE y simulacros, ficha PISE, operación en terreno, activos, infraestructura y alertas.' },
+  { titulo: 'Organización y cumplimiento', descripcion: 'CPHS y delegados SST, matriz de responsabilidades y gestión preventiva institucional.' },
+  { titulo: 'Administración y control', descripcion: 'Informes, usuarios y permisos, auditoría, monitoreo y centro de notificaciones.' },
+];
+const caracteristicasProyecto = [
+  'Gestión centralizada de múltiples establecimientos.',
+  'Seguimiento de riesgos y acciones correctivas.',
+  'Gestión documental y generación de informes.',
+  'Control de responsabilidades y cumplimiento preventivo.',
+  'Indicadores institucionales y trazabilidad completa.',
+  'Arquitectura modular, escalable y segura.',
+];
+const capacidadesProyecto = ['Gestión preventiva', 'Control territorial', 'Salud ocupacional', 'Emergencias', 'Auditoría', 'Trazabilidad'];
+const tecnologiasProyecto = [
+  { categoria: 'Servidor', herramientas: 'NestJS · Prisma · Node.js' },
+  { categoria: 'Interfaz', herramientas: 'React · TypeScript' },
+  { categoria: 'Base de datos', herramientas: 'MySQL · SQLite' },
+  { categoria: 'Integraciones', herramientas: 'Google Drive · PDFKit · Google Mail' },
+  { categoria: 'Infraestructura', herramientas: 'Docker · Nginx' },
+];
 ---
 
 <section id="actualmente-construyendo" class="seccion-construccion" aria-labelledby="titulo-construccion">
@@ -35,34 +56,81 @@ const tecnologiasProyecto = ['NestJS', 'React', 'Prisma', 'MySQL', 'Google Drive
             <p class="subtitulo-proyecto">Sistema de Gestión de Seguridad y Salud en el Trabajo</p>
           </div>
         </div>
-        <span class="estado-proyecto"><span aria-hidden="true"></span> EN DESARROLLO</span>
+        <span class="estado-proyecto"><span aria-hidden="true"></span> EN DESARROLLO | Versión 0.4</span>
       </header>
 
-      <div class="propuesta-valor">
-        <p class="ceja-construccion">GESTIÓN PREVENTIVA INSTITUCIONAL</p>
-        <h2 id="titulo-construccion">Del riesgo detectado al control y cierre verificable<span>.</span></h2>
-        <p>Plataforma institucional para gestionar la prevención de riesgos laborales, centralizando inspecciones, evaluaciones, medidas correctivas y seguimiento por establecimiento.</p>
+      <div class="introduccion-proyecto">
+        <div class="propuesta-valor">
+          <p class="ceja-construccion">GESTIÓN PREVENTIVA INSTITUCIONAL</p>
+          <h2 id="titulo-construccion">Del riesgo detectado al control y cierre verificable<span>.</span></h2>
+          <p class="descripcion-proyecto">Plataforma institucional desarrollada para el <strong>Servicio Local de Educación Pública de Colchagua</strong>, orientada a centralizar y digitalizar la prevención de riesgos laborales en sus establecimientos educacionales.</p>
+
+        </div>
+
+        <aside class="resumen-proyecto" aria-label="Alcance de la plataforma">
+          <span class="cifra-proyecto">25<span> módulos</span></span>
+          <p>Una plataforma para conectar la prevención, la gestión y el seguimiento.</p>
+          <div class="alcance-proyecto"><i class="fa fa-building-o" aria-hidden="true"></i> SLEP Colchagua</div>
+        </aside>
       </div>
 
-      <div class="modulos-gestion" aria-label="Módulos principales del SIGSST">
-        {modulosGestion.map((modulo) => (
-          <section class="modulo-gestion">
-            <div class="cabecera-modulo">
-              <span class="numero-modulo" aria-hidden="true">{modulo.numero}</span>
-              <span class="icono-modulo" aria-hidden="true"><i class={modulo.icono}></i></span>
-            </div>
-            <h3>{modulo.titulo}</h3>
-            <p>{modulo.descripcion}</p>
-          </section>
-        ))}
+      <section class="proceso-proyecto" aria-labelledby="titulo-proceso">
+        <div class="encabezado-bloque">
+          <h3 id="titulo-proceso" class="titulo-detalle">UN CICLO DE GESTIÓN COMPLETO</h3>
+          <span class="nota-bloque">Del hallazgo a la mejora continua</span>
+        </div>
+        <ol class="modulos-gestion">
+          {modulosGestion.map((modulo) => (
+            <li class="modulo-gestion">
+              <div class="cabecera-modulo">
+                <span class="numero-modulo" aria-hidden="true">PASO {modulo.numero}</span>
+                <span class="icono-modulo" aria-hidden="true"><i class={modulo.icono}></i></span>
+              </div>
+              <h4>{modulo.titulo}</h4>
+              <p>{modulo.descripcion}</p>
+            </li>
+          ))}
+        </ol>
+      </section>
+
+      <div class="contenido-proyecto">
+        <section class="detalle-proyecto" aria-labelledby="titulo-modulos">
+          <div class="encabezado-bloque"><h3 id="titulo-modulos" class="titulo-detalle">ÁREAS DE LA PLATAFORMA</h3><span class="etiqueta-modulos">25 módulos integrados</span></div>
+          <dl class="grupos-modulos">
+            {gruposModulos.map((grupo, indice) => (
+              <div class="grupo-modulos">
+                <dt><span class="indice-grupo" aria-hidden="true">0{indice + 1}</span>{grupo.titulo}</dt>
+                <dd>{grupo.descripcion}</dd>
+              </div>
+            ))}
+          </dl>
+        </section>
+
+        <section class="panel-caracteristicas" aria-labelledby="titulo-caracteristicas">
+          <span class="icono-beneficios" aria-hidden="true"><i class="fa fa-check-circle-o"></i></span>
+          <h3 id="titulo-caracteristicas">Prevención conectada.<br />Gestión trazable.</h3>
+          <p class="descripcion-beneficios">Riesgos, responsables y evidencias en un mismo lugar.</p>
+          <ul class="caracteristicas-proyecto">
+            {caracteristicasProyecto.map((caracteristica) => <li><i class="fa fa-check" aria-hidden="true"></i><span>{caracteristica}</span></li>)}
+          </ul>
+        </section>
+
       </div>
 
       <footer class="pie-construccion">
+        <section aria-labelledby="titulo-tecnologias">
+          <div class="encabezado-bloque"><h3 id="titulo-tecnologias" class="titulo-detalle">BASE TECNOLÓGICA</h3><span class="nota-bloque">Arquitectura modular y escalable</span></div>
+          <dl class="tecnologias-construccion">
+            {tecnologiasProyecto.map((tecnologia) => (
+              <div>
+                <dt>{tecnologia.categoria}</dt>
+                <dd>{tecnologia.herramientas}</dd>
+              </div>
+            ))}
+          </dl>
+        </section>
         <div class="capacidades-proyecto" aria-label="Capacidades de la plataforma">
           {capacidadesProyecto.map((capacidad) => <span>{capacidad}</span>)}
-        </div>
-        <div class="tecnologias-construccion" aria-label="Tecnologías del proyecto">
-          {tecnologiasProyecto.map((tecnologia) => <span>{tecnologia}</span>)}
         </div>
       </footer>
     </article>
@@ -71,36 +139,89 @@ const tecnologiasProyecto = ['NestJS', 'React', 'Prisma', 'MySQL', 'Google Drive
 
 <style>
   .seccion-construccion { padding: 18px 0 48px; color: var(--texto-principal); }
-  .tarjeta-construccion { overflow: hidden; padding: clamp(24px, 4vw, 36px); border: 1px solid #253449; border-radius: 16px; background: #0b1422; box-shadow: var(--sombra-superficie); transition: border-color .2s ease, box-shadow .2s ease, transform .2s ease; }
-  .tarjeta-construccion:hover { border-color: color-mix(in srgb, #38bdf8 58%, #253449); box-shadow: 0 18px 42px color-mix(in srgb, #020617 55%, transparent); transform: translateY(-3px); }
-  .encabezado-construccion { display: flex; align-items: center; justify-content: space-between; gap: 18px; padding-bottom: 21px; border-bottom: 1px solid #253449; }
-  .identidad-proyecto { display: flex; align-items: center; min-width: 0; gap: 12px; }
-  .icono-proyecto, .icono-modulo { display: grid; place-items: center; flex: 0 0 auto; color: #38bdf8; background: rgb(56 189 248 / 12%); }
-  .icono-proyecto { width: 42px; height: 42px; border-radius: 12px; font-size: 1rem; }
+  .tarjeta-construccion { padding: clamp(22px, 3.5vw, 44px); border: 1px solid var(--borde-destacado); border-radius: 24px; background: radial-gradient(ellipse at top right, var(--primario-suave), transparent 45%), var(--fondo-seccion); box-shadow: var(--sombra-superficie); }
+  .encabezado-construccion { display: flex; align-items: center; justify-content: space-between; gap: 20px; padding-bottom: 26px; border-bottom: 1px solid var(--borde); }
+  .identidad-proyecto { display: flex; align-items: center; min-width: 0; gap: 14px; }
+  .icono-proyecto, .icono-modulo { display: grid; place-items: center; flex: 0 0 auto; color: var(--primario); background: var(--primario-suave); border: 1px solid color-mix(in srgb, var(--primario) 18%, transparent); }
+  .icono-proyecto { width: 48px; height: 48px; border-radius: 14px; font-size: 1.25rem; }
   .nombre-proyecto, .subtitulo-proyecto, .propuesta-valor p, .modulo-gestion p { margin: 0; }
-  .nombre-proyecto { color: #f1f5f9; font-size: clamp(1.38rem, 2vw, 1.5rem); font-weight: 700; line-height: 1; letter-spacing: -.03em; }
-  .subtitulo-proyecto { margin-top: 5px; color: #94a3b8; font-size: .7rem; line-height: 1.35; }
-  .estado-proyecto { display: inline-flex; align-items: center; flex: 0 0 auto; gap: 7px; padding: 6px 9px; border: 1px solid rgb(251 191 36 / 32%); border-radius: 999px; color: #fbbf24; background: rgb(251 191 36 / 8%); font: .59rem ui-monospace, SFMono-Regular, Consolas, monospace; letter-spacing: .08em; white-space: nowrap; }
-  .estado-proyecto > span { width: 6px; height: 6px; border-radius: 50%; background: currentColor; }
-  .propuesta-valor { max-width: 780px; margin-top: 26px; }
-  .ceja-construccion { margin-bottom: 9px !important; color: #38bdf8; font: .6rem ui-monospace, SFMono-Regular, Consolas, monospace; letter-spacing: .1em; }
-  .propuesta-valor h2 { max-width: 720px; margin: 0; color: #f1f5f9; font-size: clamp(1.22rem, 2.25vw, 1.55rem); font-weight: 650; line-height: 1.25; letter-spacing: -.025em; }
-  .propuesta-valor h2 > span { color: #38bdf8; }
-  .propuesta-valor > p:last-child { max-width: 690px; margin-top: 11px; color: #94a3b8; font-size: .83rem; line-height: 1.65; }
-  .modulos-gestion { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px; margin-top: 26px; }
-  .modulo-gestion { min-width: 0; padding: 17px; border: 1px solid #253449; border-radius: 14px; background: #101e30; transition: border-color .2s ease, background .2s ease; }
-  .modulo-gestion:hover { border-color: rgb(56 189 248 / 52%); background: color-mix(in srgb, #101e30 87%, #38bdf8); }
+  .nombre-proyecto { color: var(--texto-principal); font-size: 1.5rem; font-weight: 750; line-height: 1.1; letter-spacing: -.04em; }
+  .subtitulo-proyecto { margin-top: 6px; color: var(--texto-secundario); font-size: .73rem; line-height: 1.5; }
+  .estado-proyecto { display: inline-flex; align-items: center; gap: 8px; padding: 8px 12px; border: 1px solid var(--borde-destacado); border-radius: 999px; color: var(--texto-principal); background: var(--fondo-tarjeta); font: .62rem ui-monospace, SFMono-Regular, Consolas, monospace; letter-spacing: .04em; }
+  .estado-proyecto > span { flex: 0 0 auto; width: 7px; height: 7px; border-radius: 50%; background: #fbbf24; box-shadow: 0 0 0 4px rgb(251 191 36 / 10%); }
+  .introduccion-proyecto { display: grid; grid-template-columns: minmax(0, 1fr) minmax(220px, .43fr); gap: clamp(24px, 4vw, 56px); align-items: center; padding: 38px 0; }
+  .ceja-construccion, .titulo-detalle { color: var(--primario); font: .65rem ui-monospace, SFMono-Regular, Consolas, monospace; letter-spacing: .09em; line-height: 1.6; }
+  .propuesta-valor .ceja-construccion { margin-bottom: 14px; }
+  .propuesta-valor h2 { max-width: 670px; margin: 0; color: var(--texto-principal); font-size: clamp(1.7rem, 3vw, 2.6rem); font-weight: 650; line-height: 1.15; letter-spacing: -.045em; text-wrap: balance; }
+  .propuesta-valor h2 > span { color: var(--primario); }
+  .propuesta-valor .descripcion-proyecto { max-width: 650px; margin-top: 20px; color: var(--texto-secundario); font-size: .86rem; line-height: 1.8; }
+  .descripcion-proyecto strong { color: var(--texto-principal); font-weight: 550; }
+  .resumen-proyecto { padding: 26px; border: 1px solid color-mix(in srgb, var(--primario) 24%, var(--borde)); border-radius: 18px; background: linear-gradient(135deg, var(--primario-suave), transparent); }
+  .cifra-proyecto { display: block; color: var(--primario); font-size: 4.2rem; font-weight: 650; line-height: 1; letter-spacing: -.07em; }
+  .cifra-proyecto > span { color: var(--texto-principal); font-size: .95rem; font-weight: 500; letter-spacing: -.02em; }
+  .resumen-proyecto p { margin: 15px 0 20px; color: var(--texto-secundario); font-size: .8rem; line-height: 1.65; }
+  .alcance-proyecto { display: flex; align-items: center; gap: 9px; padding-top: 16px; border-top: 1px solid var(--borde); color: var(--texto-secundario); font-size: .7rem; }
+  .alcance-proyecto i { color: var(--primario); }
+  .encabezado-bloque { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 10px 16px; margin-bottom: 18px; }
+  .titulo-detalle { margin: 0; }
+  .nota-bloque { color: var(--texto-secundario); font-size: .7rem; }
+  .modulos-gestion { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; margin: 0; padding: 0; list-style: none; }
+  .modulo-gestion { position: relative; min-width: 0; padding: 22px; border: 1px solid var(--borde); border-radius: 16px; background: var(--fondo-tarjeta); }
+  .modulo-gestion:not(:last-child)::after { content: '→'; position: absolute; top: 33px; right: -14px; z-index: 1; display: grid; place-items: center; width: 26px; height: 26px; border: 1px solid var(--borde-destacado); border-radius: 50%; color: var(--primario); background: var(--fondo-seccion); font-size: .8rem; }
   .cabecera-modulo { display: flex; align-items: center; justify-content: space-between; gap: 10px; }
-  .numero-modulo { color: #94a3b8; font: .62rem ui-monospace, SFMono-Regular, Consolas, monospace; letter-spacing: .08em; }
-  .icono-modulo { width: 31px; height: 31px; border-radius: 9px; font-size: .78rem; }
-  .modulo-gestion h3 { margin: 15px 0 7px; color: #f1f5f9; font-size: .86rem; font-weight: 600; line-height: 1.35; }
-  .modulo-gestion p { color: #94a3b8; font-size: .72rem; line-height: 1.58; }
-  .pie-construccion { display: grid; gap: 14px; margin-top: 24px; padding-top: 19px; border-top: 1px solid #253449; }
-  .capacidades-proyecto, .tecnologias-construccion { display: flex; flex-wrap: wrap; gap: 7px; }
-  .capacidades-proyecto span, .tecnologias-construccion span { padding: 5px 8px; border-radius: 6px; font: .61rem ui-monospace, SFMono-Regular, Consolas, monospace; line-height: 1; }
-  .capacidades-proyecto span { border: 1px solid rgb(56 189 248 / 27%); color: #7dd3fc; background: rgb(56 189 248 / 8%); }
-  .tecnologias-construccion span { border: 1px solid #253449; color: #94a3b8; background: rgb(15 23 42 / 55%); }
-  @media (max-width: 767px) { .seccion-construccion { padding: 8px 0 38px; } .tarjeta-construccion { padding: 24px; } .modulos-gestion { grid-template-columns: 1fr; } }
-  @media (max-width: 440px) { .encabezado-construccion { align-items: flex-start; flex-direction: column; } .estado-proyecto { margin-left: 54px; } .subtitulo-proyecto { max-width: 220px; } }
-  @media (prefers-reduced-motion: reduce) { .tarjeta-construccion, .modulo-gestion { transition: none; } .tarjeta-construccion:hover { transform: none; } }
+  .numero-modulo { order: 1; color: var(--texto-secundario); font: .6rem ui-monospace, SFMono-Regular, Consolas, monospace; letter-spacing: .08em; }
+  .icono-modulo { width: 36px; height: 36px; border-radius: 10px; font-size: .9rem; }
+  .modulo-gestion h4 { margin: 20px 0 10px; color: var(--texto-principal); font-size: .9rem; font-weight: 600; line-height: 1.4; letter-spacing: -.02em; }
+  .modulo-gestion p { color: var(--texto-secundario); font-size: .76rem; line-height: 1.75; }
+  .contenido-proyecto { display: grid; grid-template-columns: minmax(0, 1.35fr) minmax(0, 1fr); align-items: start; gap: 32px; margin-top: 34px; padding-top: 32px; border-top: 1px solid var(--borde); }
+  .etiqueta-modulos { padding: 4px 8px; border-radius: 6px; background: var(--primario-suave); color: var(--primario); font-size: .63rem; }
+  .grupos-modulos { margin: 0; }
+  .grupo-modulos { position: relative; padding: 16px 0 16px 34px; border-bottom: 1px solid var(--borde); }
+  .grupo-modulos:first-child { padding-top: 4px; }
+  .grupo-modulos:last-child { padding-bottom: 0; border-bottom: 0; }
+  .indice-grupo { position: absolute; left: 0; padding-top: 2px; color: var(--primario); font: .65rem ui-monospace, SFMono-Regular, Consolas, monospace; }
+  .grupos-modulos dt { margin-bottom: 6px; color: var(--texto-principal); font-size: .84rem; font-weight: 600; }
+  .grupos-modulos dd { margin: 0; color: var(--texto-secundario); font-size: .76rem; line-height: 1.7; }
+  .panel-caracteristicas { padding: 26px; border: 1px solid var(--borde); border-radius: 18px; background: var(--fondo-tarjeta); }
+  .icono-beneficios { color: var(--primario); font-size: 1.5rem; }
+  .panel-caracteristicas h3 { margin: 14px 0 10px; color: var(--texto-principal); font-size: clamp(1.2rem, 2vw, 1.5rem); font-weight: 600; line-height: 1.3; letter-spacing: -.035em; }
+  .descripcion-beneficios { margin: 0 0 22px; color: var(--texto-secundario); font-size: .78rem; line-height: 1.65; }
+  .caracteristicas-proyecto { display: grid; gap: 14px; margin: 0; padding: 0; list-style: none; }
+  .caracteristicas-proyecto li { display: flex; align-items: baseline; gap: 10px; color: var(--texto-secundario); font-size: .75rem; line-height: 1.65; }
+  .caracteristicas-proyecto i { flex: 0 0 auto; color: var(--primario); font-size: .65rem; }
+  .pie-construccion { display: grid; gap: 22px; margin-top: 32px; padding-top: 26px; border-top: 1px solid var(--borde); }
+  .tecnologias-construccion { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 12px; margin: 0; }
+  .tecnologias-construccion > div { padding: 14px; border: 1px solid var(--borde); border-radius: 10px; background: var(--fondo-tarjeta); }
+  .tecnologias-construccion dt { margin-bottom: 8px; color: var(--texto-principal); font-size: .72rem; font-weight: 600; }
+  .tecnologias-construccion dd { margin: 0; color: var(--texto-secundario); font-size: .7rem; line-height: 1.7; overflow-wrap: anywhere; }
+  .capacidades-proyecto { display: flex; flex-wrap: wrap; gap: 8px; }
+  .capacidades-proyecto span { padding: 5px 9px; border: 1px solid var(--borde); border-radius: 999px; color: var(--texto-secundario); font-size: .63rem; line-height: 1.5; }
+  @media (max-width: 991px) {
+    .introduccion-proyecto { grid-template-columns: minmax(0, 1fr) 220px; gap: 24px; }
+    .contenido-proyecto { gap: 24px; }
+    .tecnologias-construccion { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+    .modulo-gestion { padding: 18px; }
+  }
+  @media (max-width: 767px) {
+    .seccion-construccion { padding: 8px 0 38px; }
+    .tarjeta-construccion { border-radius: 18px; }
+    .encabezado-construccion { align-items: flex-start; flex-direction: column; gap: 18px; }
+    .introduccion-proyecto, .contenido-proyecto, .modulos-gestion { grid-template-columns: minmax(0, 1fr); }
+    .introduccion-proyecto { padding: 28px 0; }
+    .resumen-proyecto { padding: 20px; }
+    .cifra-proyecto { font-size: 3.2rem; }
+    .resumen-proyecto p { margin: 12px 0; }
+    .modulo-gestion:not(:last-child)::after { content: '↓'; top: auto; bottom: -21px; right: 22px; }
+    .modulo-gestion h4 { margin-top: 15px; }
+    .contenido-proyecto { margin-top: 28px; padding-top: 26px; }
+    .panel-caracteristicas { padding: 22px; }
+    .tecnologias-construccion { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    .tecnologias-construccion > div:last-child { grid-column: 1 / -1; }
+  }
+  @media (max-width: 359px) {
+    .tarjeta-construccion { padding: 18px; }
+    .identidad-proyecto { align-items: flex-start; gap: 10px; }
+    .estado-proyecto { font-size: .55rem; letter-spacing: 0; }
+    .tecnologias-construccion { grid-template-columns: minmax(0, 1fr); }
+  }
 </style>
