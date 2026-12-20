@@ -124,7 +124,7 @@
         escribirHtml(generarHtmlHabilidades());
         break;
       case 'projects':
-        escribir('Libro de Clases Digital    → Angular · Flask · MySQL\nTrámites Online (SIMPLE)   → Flask · ClaveÚnica\nConcejos Escolares         → Next.js · NestJS\nTareas y Proyectos         → Angular · Flask\nTrazabilidad Documental    → C# · Python · MySQL\nEtiquetado Industrial      → PLC · Raspberry Pi\nMonitoreo de Salud         → Python · Flask');
+        escribir('Libro de Clases Digital    a Angular · Flask · MySQL\nTrámites Online (SIMPLE)   a Flask · ClaveÚnica\nConcejos Escolares         a Next.js · NestJS\nTareas y Proyectos         a Angular · Flask\nTrazabilidad Documental    a C# · Python · MySQL\nEtiquetado Industrial      a PLC · Raspberry Pi\nMonitoreo de Salud         a Python · Flask');
         break;
       case 'experience':
         escribir('2024 — actual   SLEP Colchagua · Ingeniero de Software\n2021 — 2024     Johnson Fruit · Encargado del Área TI\n2019 — 2021     Municipalidad de Chimbarongo · Prácticas\n2016 — 2021     Formación técnica y profesional');

@@ -1,61 +1,368 @@
 ---
 const ecosistema = [
   {
-    icono: 'fa-desktop',
-    titulo: 'Frontend',
-    descripcion: 'Interfaces administrativas responsivas y orientadas a flujos complejos.',
-    tecnologias: [
-      { nombre: 'Angular + PrimeNG 22', experiencia: 'Uso principal · Producción', proyectos: 'Libro de Clases en producción, portales y paneles administrativos' },
-      { nombre: 'TypeScript', experiencia: 'Uso principal · Producción', proyectos: 'Aplicaciones SPA, formularios y servicios frontend' },
-      { nombre: 'Componentes UI y tablas', experiencia: 'Uso frecuente · Producción', proyectos: 'PrimeNG 22, tablas, dashboards y componentes institucionales' },
-      { nombre: 'React y ecosistema UI', experiencia: 'Experiencia aplicada', proyectos: 'React, Tailwind, Bootstrap, HTML5, CSS3 y SCSS' },
-    ],
+    "icono": "fa-desktop",
+    "titulo": "Frontend",
+    "descripcion": "Desarrollo de aplicaciones web responsivas, interfaces administrativas, componentes reutilizables y experiencias de usuario orientadas a procesos empresariales e institucionales.",
+    "tecnologias": [
+      {
+        "nombre": "Angular",
+        "experiencia": "Especialización principal",
+        "aplicacion": "Aplicaciones SPA, sistemas institucionales, plataformas educativas y portales administrativos.",
+        "proyectos": [
+          "Libro de Clases Digital",
+          "Portal de Consejos Escolares"
+        ],
+        "icono": "fab fa-angular"
+      },
+      {
+        "nombre": "PrimeNG",
+        "experiencia": "Especialización principal",
+        "aplicacion": "Componentes UI, tablas avanzadas, dashboards, formularios y sistemas de gestión.",
+        "proyectos": [
+          "Libro de Clases Digital"
+        ],
+        "icono": "fa fa-th-large"
+      },
+      {
+        "nombre": "Angular Material",
+        "experiencia": "Experiencia aplicada",
+        "aplicacion": "Interfaces basadas en Material Design, componentes reutilizables y formularios.",
+        "proyectos": [],
+        "icono": "fab fa-angular"
+      },
+      {
+        "nombre": "TypeScript y JavaScript",
+        "experiencia": "Especialización principal",
+        "aplicacion": "Lógica de negocio, programación orientada a objetos, servicios e interfaces web.",
+        "proyectos": [
+          "Libro de Clases Digital"
+        ],
+        "icono": "fa fa-code"
+      },
+      {
+        "nombre": "RxJS",
+        "experiencia": "Uso frecuente · Producción",
+        "aplicacion": "Programación reactiva, observables, comunicación asíncrona e integración de servicios.",
+        "proyectos": [],
+        "icono": "fa fa-exchange"
+      },
+      {
+        "nombre": "React y Next.js",
+        "experiencia": "Experiencia aplicada",
+        "aplicacion": "Aplicaciones web modernas, componentes reutilizables e integración con APIs.",
+        "proyectos": [],
+        "icono": "fab fa-react"
+      },
+      {
+        "nombre": "Blazor Web App",
+        "experiencia": "Experiencia aplicada",
+        "aplicacion": "Aplicaciones web interactivas mediante C#, Razor Components y el ecosistema .NET.",
+        "proyectos": [],
+        "icono": "fa fa-code"
+      },
+      {
+        "nombre": "HTML5, CSS3 y SCSS",
+        "experiencia": "Uso frecuente · Producción",
+        "aplicacion": "Maquetación, diseño responsivo, personalización y estilos de aplicaciones web.",
+        "proyectos": [],
+        "icono": "fab fa-html5"
+      },
+      {
+        "nombre": "Tailwind CSS y Bootstrap",
+        "experiencia": "Experiencia aplicada",
+        "aplicacion": "Diseño de interfaces responsivas y sistemas de componentes visuales.",
+        "proyectos": [],
+        "icono": "fab fa-bootstrap"
+      }
+    ]
   },
   {
-    icono: 'fa-code',
-    titulo: 'Backend',
-    descripcion: 'Servicios seguros, integración de sistemas y lógica de negocio mantenible.',
-    tecnologias: [
-      { nombre: 'Python / Flask', experiencia: 'Uso principal · Producción', proyectos: 'SIMPLE, APIs institucionales, interoperabilidad y automatizaciones' },
-      { nombre: 'Node.js / NestJS', experiencia: 'Uso frecuente · Producción', proyectos: 'Servicios REST, integraciones y procesos en tiempo real' },
-      { nombre: 'C# / .NET', experiencia: 'Experiencia aplicada · Producción', proyectos: 'Minimal APIs, automatización industrial y aplicaciones empresariales' },
-      { nombre: 'APIs y mensajería', experiencia: 'Uso transversal', proyectos: 'REST, Swagger/OpenAPI, WebSockets, Socket.IO, SendGrid y Nodemailer' },
-    ],
+    "icono": "fa-code",
+    "titulo": "Backend",
+    "descripcion": "Diseño y desarrollo de servicios, APIs, lógica de negocio e integración de sistemas.",
+    "tecnologias": [
+      {
+        "nombre": "Python",
+        "experiencia": "Especialización principal",
+        "aplicacion": "Desarrollo backend, automatización de procesos, procesamiento de información e integración de sistemas.",
+        "proyectos": [
+          "Libro de Clases Digital",
+          "Servicios de interoperabilidad"
+        ],
+        "icono": "fab fa-python"
+      },
+      {
+        "nombre": "Flask",
+        "experiencia": "Especialización principal",
+        "aplicacion": "APIs REST, aplicaciones institucionales e interoperabilidad.",
+        "proyectos": [
+          "Libro de Clases Digital",
+          "Servicios de interoperabilidad"
+        ],
+        "icono": "fa fa-flask"
+      },
+      {
+        "nombre": "Node.js",
+        "experiencia": "Uso frecuente · Producción",
+        "aplicacion": "Servicios backend, integraciones, automatización y aplicaciones en tiempo real.",
+        "proyectos": [],
+        "icono": "fab fa-node-js"
+      },
+      {
+        "nombre": "NestJS",
+        "experiencia": "Uso frecuente · Producción",
+        "aplicacion": "Arquitecturas modulares, APIs REST y servicios backend escalables.",
+        "proyectos": [],
+        "icono": "fa fa-code"
+      },
+      {
+        "nombre": "C# y .NET",
+        "experiencia": "Experiencia aplicada",
+        "aplicacion": "Aplicaciones empresariales, automatización y desarrollo de soluciones informáticas.",
+        "proyectos": [],
+        "icono": "fa fa-code"
+      },
+      {
+        "nombre": "ASP.NET Core",
+        "experiencia": "Experiencia aplicada",
+        "aplicacion": "Web APIs, Minimal APIs, servicios backend e integración con Blazor.",
+        "proyectos": [],
+        "icono": "fa fa-code"
+      },
+      {
+        "nombre": "REST y Swagger/OpenAPI",
+        "experiencia": "Uso frecuente · Producción",
+        "aplicacion": "Diseño, integración, documentación y consumo de APIs.",
+        "proyectos": [
+          "Servicios de interoperabilidad institucional"
+        ],
+        "icono": "fa fa-exchange"
+      },
+      {
+        "nombre": "WebSockets y Socket.IO",
+        "experiencia": "Experiencia aplicada",
+        "aplicacion": "Comunicación bidireccional y servicios en tiempo real.",
+        "proyectos": [],
+        "icono": "fa fa-comments"
+      },
+      {
+        "nombre": "SendGrid y Nodemailer",
+        "experiencia": "Experiencia aplicada",
+        "aplicacion": "Notificaciones, automatización de correos e integración de mensajería.",
+        "proyectos": [],
+        "icono": "fa fa-envelope"
+      }
+    ]
   },
   {
-    icono: 'fa-database',
-    titulo: 'Datos',
-    descripcion: 'Modelado relacional, persistencia y explotación de información operativa.',
-    tecnologias: [
-      { nombre: 'MySQL', experiencia: 'Uso principal · Producción', proyectos: 'Sistemas institucionales, trazabilidad y portales web' },
-      { nombre: 'SQL Server', experiencia: 'Uso frecuente · Producción', proyectos: 'Aplicaciones empresariales e integración de datos' },
-      { nombre: 'SQLAlchemy', experiencia: 'Uso principal · Producción', proyectos: 'Modelos, migraciones y consultas en plataformas Flask' },
-      { nombre: 'Reportes e integraciones', experiencia: 'Uso transversal', proyectos: 'SQLite, Google Sheets API, Excel/XLSX, PDFMake, jsPDF y Chart.js' },
-    ],
+    "icono": "fa-database",
+    "titulo": "Bases de Datos y Persistencia",
+    "descripcion": "Diseño, administración y modelamiento de bases de datos relacionales y no relacionales.",
+    "tecnologias": [
+      {
+        "nombre": "MySQL",
+        "experiencia": "Especialización principal",
+        "aplicacion": "Sistemas institucionales, plataformas web, trazabilidad y gestión administrativa.",
+        "proyectos": [
+          "Libro de Clases Digital"
+        ],
+        "icono": "fa fa-database"
+      },
+      {
+        "nombre": "PostgreSQL",
+        "experiencia": "Experiencia aplicada",
+        "aplicacion": "Bases de datos relacionales, aplicaciones web y persistencia de información.",
+        "proyectos": [],
+        "icono": "fa fa-database"
+      },
+      {
+        "nombre": "Microsoft SQL Server",
+        "experiencia": "Uso frecuente · Producción",
+        "aplicacion": "Aplicaciones empresariales, operaciones industriales e integración de datos.",
+        "proyectos": [],
+        "icono": "fa fa-database"
+      },
+      {
+        "nombre": "MongoDB",
+        "experiencia": "Experiencia aplicada",
+        "aplicacion": "Persistencia no relacional y almacenamiento de documentos.",
+        "proyectos": [],
+        "icono": "fa fa-database"
+      },
+      {
+        "nombre": "Redis",
+        "experiencia": "Experiencia aplicada",
+        "aplicacion": "Almacenamiento en memoria y gestión de caché para aplicaciones.",
+        "proyectos": [],
+        "icono": "fa fa-database"
+      },
+      {
+        "nombre": "SQLite",
+        "experiencia": "Experiencia aplicada",
+        "aplicacion": "Persistencia local, prototipos y aplicaciones ligeras.",
+        "proyectos": [],
+        "icono": "fa fa-database"
+      },
+      {
+        "nombre": "SQLAlchemy",
+        "experiencia": "Especialización principal",
+        "aplicacion": "ORM, modelamiento de entidades, consultas y persistencia en aplicaciones Python.",
+        "proyectos": [
+          "Libro de Clases Digital"
+        ],
+        "icono": "fa fa-sitemap"
+      },
+      {
+        "nombre": "Entity Framework Core",
+        "experiencia": "Experiencia aplicada",
+        "aplicacion": "ORM para .NET, relaciones entre entidades, migraciones e integración con PostgreSQL.",
+        "proyectos": [],
+        "icono": "fa fa-sitemap"
+      },
+      {
+        "nombre": "SQL y modelamiento de datos",
+        "experiencia": "Uso frecuente · Producción",
+        "aplicacion": "Consultas, relaciones, normalización, índices e integridad referencial.",
+        "proyectos": [],
+        "icono": "fa fa-table"
+      }
+    ]
   },
   {
-    icono: 'fa-server',
-    titulo: 'Infraestructura',
-    descripcion: 'Despliegue, observabilidad y continuidad de plataformas en producción.',
-    tecnologias: [
-      { nombre: 'Docker', experiencia: 'Uso principal · Producción', proyectos: 'Contenedores de aplicaciones, APIs y servicios institucionales' },
-      { nombre: 'Kubernetes', experiencia: 'Experiencia aplicada · Laboratorio y despliegues controlados', proyectos: 'Orquestación de contenedores en entornos de práctica y validación' },
-      { nombre: 'Nginx', experiencia: 'Uso principal · Producción', proyectos: 'Proxy inverso, publicación segura y entrega de aplicaciones' },
-      { nombre: 'Linux', experiencia: 'Administración · Producción', proyectos: 'Servidores, Bash, monitoreo y continuidad operativa' },
-      { nombre: 'Operación y despliegue', experiencia: 'Experiencia aplicada', proyectos: 'GitHub Actions, Sentry, Windows Server, redes y conectividad' },
-    ],
-  },
+    "icono": "fa-server",
+    "titulo": "Infraestructura y DevOps",
+    "descripcion": "Administración de servidores, despliegue, automatización y continuidad de servicios tecnológicos.",
+    "tecnologias": [
+      {
+        "nombre": "Docker y Docker Compose",
+        "experiencia": "Especialización principal",
+        "aplicacion": "Contenerización de aplicaciones, APIs, bases de datos y servicios institucionales.",
+        "proyectos": [
+          "Libro de Clases Digital"
+        ],
+        "icono": "fab fa-docker"
+      },
+      {
+        "nombre": "Kubernetes",
+        "experiencia": "Experiencia en laboratorio",
+        "aplicacion": "Orquestación de contenedores, administración de servicios y despliegues controlados.",
+        "proyectos": [],
+        "icono": "fa fa-cubes"
+      },
+      {
+        "nombre": "Nginx",
+        "experiencia": "Especialización principal",
+        "aplicacion": "Proxy inverso, publicación de aplicaciones y configuración de servicios web.",
+        "proyectos": [
+          "Libro de Clases Digital"
+        ],
+        "icono": "fa fa-server"
+      },
+      {
+        "nombre": "Linux y Debian",
+        "experiencia": "Uso frecuente · Producción",
+        "aplicacion": "Administración de servidores, servicios, permisos y continuidad operativa.",
+        "proyectos": [],
+        "icono": "fab fa-linux"
+      },
+      {
+        "nombre": "Windows Server",
+        "experiencia": "Uso frecuente · Producción",
+        "aplicacion": "Infraestructura empresarial, administración de servicios y recursos tecnológicos.",
+        "proyectos": [
+          "Infraestructura de Johnson Fruit"
+        ],
+        "icono": "fab fa-windows"
+      },
+      {
+        "nombre": "Git y GitHub",
+        "experiencia": "Experiencia aplicada",
+        "aplicacion": "Control de versiones, gestión de repositorios y mantenimiento de código fuente.",
+        "proyectos": [],
+        "icono": "fab fa-github"
+      },
+      {
+        "nombre": "GitHub Actions",
+        "experiencia": "Experiencia aplicada",
+        "aplicacion": "Automatización de flujos de trabajo e integración y despliegue continuo.",
+        "proyectos": [],
+        "icono": "fab fa-github"
+      },
+      {
+        "nombre": "Bash",
+        "experiencia": "Experiencia aplicada",
+        "aplicacion": "Automatización de tareas, administración de servidores y ejecución de scripts.",
+        "proyectos": [],
+        "icono": "fa fa-terminal"
+      },
+      {
+        "nombre": "Sentry",
+        "experiencia": "Experiencia aplicada",
+        "aplicacion": "Monitoreo de aplicaciones, seguimiento de errores y diagnóstico de incidencias.",
+        "proyectos": [],
+        "icono": "fa fa-search"
+      },
+      {
+        "nombre": "Redes e infraestructura TI",
+        "experiencia": "Uso frecuente · Producción",
+        "aplicacion": "Conectividad, configuración de equipos, servicios de red y continuidad operacional.",
+        "proyectos": [
+          "Infraestructura de SLEP Colchagua",
+          "Infraestructura de Johnson Fruit"
+        ],
+        "icono": "fa fa-sitemap"
+      }
+    ]
+  }
 ];
-function obtenerIconoTecnologia(nombre: string) {
-  const iconos: Record<string, string> = {
-    'Angular + PrimeNG 22': 'fab fa-angular', TypeScript: 'fa fa-code', 'Componentes UI y tablas': 'fa fa-th-large', 'React y ecosistema UI': 'fab fa-react',
-    'Python / Flask': 'fab fa-python', 'Node.js / NestJS': 'fab fa-node-js', 'C# / .NET': 'fa fa-code', 'APIs y mensajería': 'fa fa-exchange',
-    MySQL: 'fa fa-database', 'SQL Server': 'fa fa-database', SQLAlchemy: 'fa fa-sitemap', 'Reportes e integraciones': 'fa fa-bar-chart',
-    Docker: 'fab fa-docker', Kubernetes: 'fa fa-cubes', Nginx: 'fa fa-server', Linux: 'fab fa-linux', 'Operación y despliegue': 'fa fa-cogs',
-  };
-  return iconos[nombre] ?? 'fa fa-code';
-}
-
+const competenciasTransversales = [
+  {
+    "icono": "fa-lock",
+    "titulo": "Seguridad de aplicaciones",
+    "elementos": [
+      "Autenticación y autorización",
+      "JWT y control de acceso basado en roles (RBAC)",
+      "Protección de rutas y endpoints",
+      "Autenticación de doble factor (2FA)",
+      "HTTPS, TLS y protección de datos"
+    ]
+  },
+  {
+    "icono": "fa-cubes",
+    "titulo": "Arquitectura e ingeniería de software",
+    "elementos": [
+      "Arquitectura modular y cliente-servidor",
+      "Principios SOLID y patrones de diseño",
+      "Separación de responsabilidades",
+      "Integración e interoperabilidad",
+      "Documentación técnica"
+    ]
+  },
+  {
+    "icono": "fa-bar-chart",
+    "titulo": "Reportes y visualización de datos",
+    "elementos": [
+      "Chart.js",
+      "PDFMake y jsPDF",
+      "Excel y XLSX",
+      "Google Sheets API",
+      "Reportes y documentos automatizados"
+    ]
+  },
+  {
+    "icono": "fa-exchange",
+    "titulo": "Integraciones y servicios externos",
+    "elementos": [
+      "Google APIs y Mapbox",
+      "Servicios de correo electrónico",
+      "Consumo e integración de APIs REST",
+      "Plataforma SIMPLE",
+      "Interoperabilidad institucional"
+    ]
+  }
+];
+const niveles = ["Especialización principal", "Uso frecuente · Producción", "Experiencia aplicada", "Experiencia en laboratorio"];
 ---
 
 <section id="tech-stack" class="tech-stack-section">
@@ -63,8 +370,14 @@ function obtenerIconoTecnologia(nombre: string) {
     <header class="tech-ecosystem-heading text-center">
       <span class="tech-ecosystem-eyebrow">ECOSISTEMA TECNOLÓGICO</span>
       <h2 class="text-uppercase section-heading text-gradient">Stack Tecnológico</h2>
-      <p class="section-subheading">Tecnologías utilizadas en soluciones reales, organizadas según el lugar que ocupan dentro de la arquitectura.</p>
+      <p class="section-subheading">Tecnologías, frameworks y herramientas utilizadas en el diseño, desarrollo, integración, despliegue y mantenimiento de soluciones informáticas, organizadas según su función dentro de la arquitectura de software.</p>
     </header>
+
+    <div class="filtros-tecnologia" role="group" aria-label="Filtrar por nivel de experiencia">
+      <button type="button" data-filtro-tecnologia="todos" aria-pressed="true">Todos</button>
+      {niveles.map((nivel) => <button type="button" data-filtro-tecnologia={nivel} aria-pressed="false">{nivel}</button>)}
+    </div>
+    <p class="leyenda-niveles">Especialización principal: tecnologías centrales del perfil · Uso frecuente: sistemas en producción · Experiencia aplicada: proyectos concretos · Laboratorio: práctica y validación</p>
 
     <div class="tech-ecosystem-grid">
       {ecosistema.map((grupo, indice) => (
@@ -80,13 +393,13 @@ function obtenerIconoTecnologia(nombre: string) {
 
           <div class="tech-experience-list">
             {grupo.tecnologias.map((tecnologia) => (
-              <div class="tech-experience-item" data-tech-item data-nombre={tecnologia.nombre} data-experiencia={tecnologia.experiencia} data-proyectos={tecnologia.proyectos} tabindex="0" role="button" aria-pressed="false">
+              <div class="tech-experience-item" data-tech-item data-nombre={tecnologia.nombre} data-experiencia={tecnologia.experiencia} data-proyectos={JSON.stringify(tecnologia.proyectos)} data-nivel={tecnologia.experiencia} tabindex="0" role="button" aria-pressed="false">
                 <div class="tech-experience-title">
-                  <span class="tech-experience-logo" aria-hidden="true"><i class={obtenerIconoTecnologia(tecnologia.nombre)}></i></span>
+                  <span class="tech-experience-logo" aria-hidden="true"><i class={tecnologia.icono}></i></span>
                   <h4>{tecnologia.nombre}</h4>
                 </div>
                 <span class="tech-experience-meta">{tecnologia.experiencia}</span>
-                <p>{tecnologia.proyectos}</p>
+                <p>{tecnologia.aplicacion}</p>
               </div>
             ))}
           </div>
@@ -95,16 +408,26 @@ function obtenerIconoTecnologia(nombre: string) {
             <strong data-tech-context-name>{grupo.tecnologias[0].nombre}</strong>
             <span data-tech-context-experience>{grupo.tecnologias[0].experiencia}</span>
             <p>Utilizado en:</p>
-            <ul data-tech-context-projects>{grupo.tecnologias[0].proyectos.split(', ').map((proyecto) => <li>{proyecto}</li>)}</ul>
+            <ul data-tech-context-projects>{grupo.tecnologias[0].proyectos.length ? grupo.tecnologias[0].proyectos.map((proyecto) => <li>{proyecto}</li>) : <li>Proyecto específico no indicado.</li>}</ul>
           </div>
         </article>
       ))}
     </div>
 
-    <div class="tech-ecosystem-note">
-      <i class="fa fa-puzzle-piece" aria-hidden="true"></i>
-      <p><strong>Integración transversal:</strong> autenticación y control de acceso, documentación técnica, Google APIs, Mapbox, reportes PDF/Excel y despliegue continuo se incorporan según las necesidades de cada solución.</p>
-    </div>
+    <section class="competencias-transversales" aria-labelledby="titulo-competencias">
+      <h3 id="titulo-competencias">Competencias tecnológicas transversales</h3>
+      <div class="cuadricula-competencias">
+        {competenciasTransversales.map((competencia) => <article><h4><i class={`fa ${competencia.icono}`} aria-hidden="true"></i> {competencia.titulo}</h4><ul>{competencia.elementos.map((elemento) => <li>{elemento}</li>)}</ul></article>)}
+      </div>
+    </section>
+    <section class="pilas-destacadas" aria-labelledby="titulo-pilas">
+      <h3 id="titulo-pilas">Stacks destacados</h3>
+      <div class="cuadricula-competencias">
+        <article><h4>Python Full Stack</h4><p>Angular · PrimeNG · Python · Flask · SQLAlchemy · MySQL</p></article>
+        <article><h4>TypeScript Full Stack</h4><p>Angular · NestJS · Node.js · PostgreSQL · Docker</p></article>
+        <article><h4>.NET Full Stack</h4><p>Blazor · C# · ASP.NET Core · Entity Framework Core · PostgreSQL</p></article>
+      </div>
+    </section>
   </div>
 </section>
 <script>
@@ -120,11 +443,24 @@ function obtenerIconoTecnologia(nombre: string) {
     if (nombre) nombre.textContent = elemento.dataset.nombre ?? '';
     if (experiencia) experiencia.textContent = elemento.dataset.experiencia ?? '';
     if (proyectos) {
-      proyectos.replaceChildren(...(elemento.dataset.proyectos ?? '').split(', ').map((proyecto) => { const elementoLista = document.createElement('li'); elementoLista.textContent = proyecto; return elementoLista; }));
+      proyectos.replaceChildren(...(JSON.parse(elemento.dataset.proyectos ?? '[]') as string[]).concat(JSON.parse(elemento.dataset.proyectos ?? '[]').length ? [] : ['Proyecto específico no indicado.']).map((proyecto) => { const elementoLista = document.createElement('li'); elementoLista.textContent = proyecto; return elementoLista; }));
     }
   }
+  const filtrosTecnologia = [...document.querySelectorAll<HTMLButtonElement>('[data-filtro-tecnologia]')];
+  filtrosTecnologia.forEach((filtro) => filtro.addEventListener('click', () => {
+    const nivel = filtro.dataset.filtroTecnologia;
+    filtrosTecnologia.forEach((boton) => boton.setAttribute('aria-pressed', String(boton === filtro)));
+    dominiosTecnologicos.forEach((dominio) => {
+      const tecnologias = [...dominio.querySelectorAll<HTMLElement>('[data-tech-item]')];
+      tecnologias.forEach((tecnologia) => { tecnologia.hidden = nivel !== 'todos' && tecnologia.dataset.nivel !== nivel; });
+      const primeraVisible = tecnologias.find((tecnologia) => !tecnologia.hidden);
+      dominio.hidden = !primeraVisible;
+      if (primeraVisible) actualizarContextoTecnologia(primeraVisible);
+    });
+  }));
   dominiosTecnologicos.forEach((dominio) => {
     const tecnologias = [...dominio.querySelectorAll<HTMLElement>('[data-tech-item]')];
+    if (tecnologias[0]) actualizarContextoTecnologia(tecnologias[0]);
     tecnologias.forEach((tecnologia) => {
       tecnologia.addEventListener('pointerenter', () => actualizarContextoTecnologia(tecnologia));
       tecnologia.addEventListener('focus', () => actualizarContextoTecnologia(tecnologia));
@@ -135,6 +471,23 @@ function obtenerIconoTecnologia(nombre: string) {
 </script>
 
 <style>
+  [data-tech-domain][hidden], [data-tech-item][hidden] { display: none; }
+  .filtros-tecnologia { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px; margin: 24px 0; }
+  .filtros-tecnologia button { border: 1px solid var(--borde); border-radius: 999px; padding: 7px 12px; background: transparent; color: var(--texto-principal); font-size: .72rem; cursor: pointer; }
+  .filtros-tecnologia button[aria-pressed='true'] { border-color: var(--primario); background: var(--primario-suave); color: var(--primario); }
+  .filtros-tecnologia button:focus-visible { outline: 2px solid var(--primario); outline-offset: 2px; }
+  .leyenda-niveles { margin: 0 auto 22px; max-width: 850px; color: var(--texto-secundario); font-size: .72rem; line-height: 1.6; text-align: center; }
+  [data-nivel='Experiencia en laboratorio'] .tech-experience-meta { color: #d99c46; }
+  [data-nivel='Experiencia aplicada'] .tech-experience-meta { color: #50a99a; }
+  .competencias-transversales, .pilas-destacadas { margin-top: 30px; }
+  .competencias-transversales h3, .pilas-destacadas h3 { color: var(--texto-principal); font-size: 1.1rem; margin-bottom: 16px; }
+  .cuadricula-competencias { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 220px), 1fr)); gap: 12px; }
+  .cuadricula-competencias article { padding: 16px; border: 1px solid var(--borde); border-radius: var(--radio-medio); background: var(--primario-suave); }
+  .cuadricula-competencias h4 { color: var(--texto-principal); font-size: .85rem; line-height: 1.4; }
+  .cuadricula-competencias h4 i { color: var(--primario); }
+  .cuadricula-competencias ul, .cuadricula-competencias p { color: var(--texto-secundario); font-size: .76rem; line-height: 1.7; margin-bottom: 0; }
+  .cuadricula-competencias ul { padding-left: 18px; }
+
   .tech-experience-item { width: 100%; text-align: left; color: inherit; cursor: pointer; }
   .tech-experience-item[aria-pressed='true'] { border-color: color-mix(in srgb, var(--primario) 55%, transparent); background: var(--primario-suave); }
   .tech-experience-logo { display: grid; place-items: center; width: 25px; height: 25px; border-radius: 7px; color: var(--primario); background: color-mix(in srgb, var(--primario) 12%, transparent); transition: transform .22s ease, color .22s ease, background .22s ease; }

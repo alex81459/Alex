@@ -83,7 +83,7 @@ const conexiones = [
         </button>
       ))}
     </div>
-    <div class="system-delivery" aria-label="Flujo de entrega continua"><span>ENTREGA CONTINUA</span><strong><i class="fab fa-git-alt" aria-hidden="true"></i> Git <b aria-hidden="true">→</b> CI/CD <small>Build · Test · Deploy</small></strong></div>
+    <div class="system-delivery" aria-label="Flujo de entrega continua"><span>ENTREGA CONTINUA</span><strong><i class="fab fa-git-alt" aria-hidden="true"></i> Git <b aria-hidden="true">a</b> CI/CD <small>Build · Test · Deploy</small></strong></div>
     <div class="system-production">
       <svg class="system-production-connection" viewBox="0 0 16 23" fill="none" aria-hidden="true">
         <path d="M4 0V23" class="connection-track" />
@@ -106,10 +106,10 @@ const conexiones = [
   <div id="system-node-detail" class="system-node-detail">
     <span class="system-detail-label">APLICADO EN PROYECTOS REALES <span aria-hidden="true">↗︎</span></span>
     <p data-node-description>{seleccionado.descripcion}</p>
-    <a href={seleccionado.enlace} data-bs-toggle="modal" data-node-project>{seleccionado.proyecto}<span aria-hidden="true"> →</span></a>
+    <a href={seleccionado.enlace} data-bs-toggle="modal" data-node-project>{seleccionado.proyecto}<span aria-hidden="true"> a</span></a>
   </div>
   <figcaption>
-    <span class="system-flow-legend"><span class="flow-label-send">Envío →</span><span class="flow-label-receive">← Recepción</span><span>Estados ilustrativos</span></span>
+    <span class="system-flow-legend"><span class="flow-label-send">Envío a</span><span class="flow-label-receive">← Recepción</span><span>Estados ilustrativos</span></span>
     <button class="system-flow-toggle" type="button" aria-pressed="false" hidden>Pausar flujo</button>
   </figcaption>
 </figure>
@@ -154,7 +154,7 @@ const conexiones = [
       nodos.forEach((elemento) => elemento.setAttribute('aria-pressed', String(elemento === nodo)));
       if (descripcion) descripcion.textContent = nodo.dataset.description ?? '';
       if (proyecto) {
-        proyecto.textContent = `${nodo.dataset.project} →`;
+        proyecto.textContent = `${nodo.dataset.project} a`;
         proyecto.setAttribute('href', nodo.dataset.href ?? '#portfolio');
       }
     }
